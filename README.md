@@ -47,18 +47,20 @@ The mask network was trained on 2,932 faces. On 727 faces it had never seen, it 
 
 ## My journey
 
-<img src="./journey.svg" width="100%" alt="My journey from community volunteer in 2022 to Computer Science student in 2026">
+Click a step to open the official website.
+
+<p><a href="https://www.shedbd.org/"><img src="./journey-1-shed.svg" width="20%" alt="2022 to 2023: SHED, community volunteer"></a><a href="https://www.cnrs.org.bd/"><img src="./journey-2-cnrs.svg" width="20%" alt="2023 to 2024: CNRS, field volunteer"></a><a href="https://www.anando-bd.org"><img src="./journey-3-anando.svg" width="20%" alt="2024 to 2025: ANANDO, hygiene education"></a><a href="https://www.cnrs.org.bd/"><img src="./journey-4-cnrs.svg" width="8.75%" alt="2025 to 2026: CNRS, ICT and IELTS training"></a><a href="https://www.unhcr.org/where-we-work/countries/bangladesh"><img src="./journey-5-unhcr.svg" width="11.25%" alt="2025 to 2026: UNHCR, ICT and IELTS training"></a><a href="https://www.uopeople.edu/"><img src="./journey-6-uopeople.svg" width="20%" alt="2026 to now: University of the People, Computer Science"></a></p>
 
 <details>
 <summary>Read my journey as text</summary>
 
 | Years | Where | What I did |
 | --- | --- | --- |
-| 2026 – now | University of the People | Studying for an Associate degree in Computer Science |
-| 2025 – 2026 | CNRS and UNHCR | Attended Advanced ICT and IELTS training as a student |
-| 2024 – 2025 | ANANDO | Taught people about personal hygiene and clean living |
-| 2023 – 2024 | CNRS | Field volunteer: collected data and made field visits |
-| 2022 – 2023 | SHED | Community volunteer: field work, water, sanitation and hygiene |
+| 2026 – now | [University of the People](https://www.uopeople.edu/) | Studying for an Associate degree in Computer Science |
+| 2025 – 2026 | [CNRS](https://www.cnrs.org.bd/) and [UNHCR](https://www.unhcr.org/where-we-work/countries/bangladesh) | Attended Advanced ICT and IELTS training as a student |
+| 2024 – 2025 | [ANANDO](https://www.anando-bd.org) | Taught people about personal hygiene and clean living |
+| 2023 – 2024 | [CNRS](https://www.cnrs.org.bd/) | Field volunteer: collected data and made field visits |
+| 2022 – 2023 | [SHED](https://www.shedbd.org/) | Community volunteer: field work, water, sanitation and hygiene |
 
 </details>
 
