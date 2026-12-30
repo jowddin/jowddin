@@ -18,7 +18,7 @@
 - **Training:** Advanced ICT and IELTS with CNRS and UNHCR, 2025 – 2026
 - **Goal:** a lasting career in technology, with a focus on cybersecurity
 
-<img src="./stats.svg" width="100%" alt="26 certificates, 11 of them in computer science and technology. 3 live websites. 99.2 percent right in the Mask Check test, 721 of 727 new faces. EF SET English C2 in reading and listening. 3 years with communities.">
+<a href="#certificates"><img src="./stats.svg" width="100%" alt="26 certificates, 11 of them in computer science and technology. 3 live websites. 99.2 percent right in the Mask Check test, 721 of 727 new faces. EF SET English C2 in reading and listening. 3 years with communities."></a>
 
 ## My projects
 
@@ -66,31 +66,31 @@ The mask network was trained on 2,932 faces. On 727 faces it had never seen, it 
 
 | Subject | What I practise | Certificates |
 | --- | --- | --- |
-| **Python** | Control flow, loops, functions, lists, dictionaries and sets | Programming for Everybody, Python Data Structures |
+| **Python** | Control flow, loops, functions, lists, dictionaries and sets | [Programming for Everybody](https://jowddin.vercel.app/certificates/coursera-programming-for-everybody.jpg), [Python Data Structures](https://jowddin.vercel.app/certificates/coursera-python-data-structures.jpg) |
 | **Java** | Programming basics and problem solving | Learning now |
-| **Cybersecurity** | Security fundamentals and information security awareness | Introduction to Computer Security, Introduction to Cyber Attacks |
-| **Computers** | Hardware, operating systems and technical support | Hardware and Operating Systems, Technical Support Fundamentals |
+| **Cybersecurity** | Security fundamentals and information security awareness | [Introduction to Computer Security](https://jowddin.vercel.app/certificates/coursera-introduction-to-computer-security.jpg), [Introduction to Cyber Attacks](https://jowddin.vercel.app/certificates/coursera-introduction-to-cyber-attacks.jpg) |
+| **Computers** | Hardware, operating systems and technical support | [Hardware and Operating Systems](https://jowddin.vercel.app/certificates/coursera-hardware-operating-systems.jpg), [Technical Support Fundamentals](https://jowddin.vercel.app/certificates/coursera-technical-support-fundamentals.jpg) |
 
 ## Certificates
 
-I have 26 certificates. Open a group to read the list, or [see the pictures on my portfolio](https://jowddin.vercel.app/#certificates).
+I have 26 certificates. **Click a name to see the certificate.** Click a group title to open or close its list. You can also [see them all on my portfolio](https://jowddin.vercel.app/#certificates).
 
-<details>
+<details open>
 <summary><b>Computer science and technology</b> (11)</summary>
 
 | Certificate | From | Date |
 | --- | --- | --- |
-| Python Data Structures | University of Michigan, on Coursera | Nov 2026 |
-| Introduction to Computer Security | Royal Holloway, University of London, on Coursera | Nov 2026 |
-| Introduction to Cyber Attacks | New York University, on Coursera | Nov 2026 |
-| Technical Support Fundamentals | Google, on Coursera | Nov 2026 |
-| Introduction to Hardware and Operating Systems | IBM, on Coursera | Nov 2026 |
-| NASA Open Science 101 | NASA | Nov 2026 |
-| Information Technology (IT) Fundamentals for Everyone | IBM, on Coursera | Nov 2026 |
-| Code Yourself! An Introduction to Programming | University of Edinburgh and Universidad ORT Uruguay, on Coursera | Nov 2026 |
-| Mathematics for Computer Science | Goldsmiths, University of London, on Coursera | Nov 2026 |
-| Programming for Everybody (Getting Started with Python) | University of Michigan, on Coursera | Oct 2026 |
-| AI and Automation: How Emerging Technologies Are Shaping the Workplace | University of the People | Jul 2026 |
+| [Python Data Structures](https://jowddin.vercel.app/certificates/coursera-python-data-structures.jpg) | University of Michigan, on Coursera | Nov 2026 |
+| [Introduction to Computer Security](https://jowddin.vercel.app/certificates/coursera-introduction-to-computer-security.jpg) | Royal Holloway, University of London, on Coursera | Nov 2026 |
+| [Introduction to Cyber Attacks](https://jowddin.vercel.app/certificates/coursera-introduction-to-cyber-attacks.jpg) | New York University, on Coursera | Nov 2026 |
+| [Technical Support Fundamentals](https://jowddin.vercel.app/certificates/coursera-technical-support-fundamentals.jpg) | Google, on Coursera | Nov 2026 |
+| [Introduction to Hardware and Operating Systems](https://jowddin.vercel.app/certificates/coursera-hardware-operating-systems.jpg) | IBM, on Coursera | Nov 2026 |
+| [NASA Open Science 101](https://jowddin.vercel.app/certificates/nasa-open-science-101.jpg) | NASA | Nov 2026 |
+| [Information Technology (IT) Fundamentals for Everyone](https://jowddin.vercel.app/certificates/coursera-it-fundamentals.jpg) | IBM, on Coursera | Nov 2026 |
+| [Code Yourself! An Introduction to Programming](https://jowddin.vercel.app/certificates/coursera-code-yourself.jpg) | University of Edinburgh and Universidad ORT Uruguay, on Coursera | Nov 2026 |
+| [Mathematics for Computer Science](https://jowddin.vercel.app/certificates/coursera-mathematics-for-computer-science.jpg) | Goldsmiths, University of London, on Coursera | Nov 2026 |
+| [Programming for Everybody (Getting Started with Python)](https://jowddin.vercel.app/certificates/coursera-programming-for-everybody.jpg) | University of Michigan, on Coursera | Oct 2026 |
+| [AI and Automation: How Emerging Technologies Are Shaping the Workplace](https://jowddin.vercel.app/certificates/uopeople-ai-and-automation.jpg) | University of the People | Jul 2026 |
 
 </details>
 
@@ -99,14 +99,14 @@ I have 26 certificates. Open a group to read the list, or [see the pictures on m
 
 | Certificate | From | Date |
 | --- | --- | --- |
-| EF SET English Certificate: C2 Proficient (77/100) | EF SET, reading and listening | Jul 2026 |
-| English B2 (Upper-Intermediate) | Kiron Open Higher Education | Apr 2026 |
-| English for Career Development | University of Pennsylvania, on Coursera | Jul 2025 |
-| English B1 (Intermediate) | Kiron Open Higher Education | Apr 2026 |
-| Consonants of American English Pronunciation | University of California, Irvine, on Coursera | Jul 2025 |
-| Fundamentals of English Grammar | UniAthena with Cambridge International Qualifications, UK | Jun 2025 |
-| ESL003: Upper-Intermediate English as a Second Language | Saylor Academy | Jun 2024 |
-| English Language Certificate Course (3 months, online) | EMM | Jan 2021 |
+| [EF SET English Certificate: C2 Proficient (77/100)](https://jowddin.vercel.app/certificates/ef-set-english.jpg) | EF SET, reading and listening | Jul 2026 |
+| [English B2 (Upper-Intermediate)](https://jowddin.vercel.app/certificates/kiron-english-b2.jpg) | Kiron Open Higher Education | Apr 2026 |
+| [English for Career Development](https://jowddin.vercel.app/certificates/coursera-english-for-career-development.jpg) | University of Pennsylvania, on Coursera | Jul 2025 |
+| [English B1 (Intermediate)](https://jowddin.vercel.app/certificates/kiron-english-b1.jpg) | Kiron Open Higher Education | Apr 2026 |
+| [Consonants of American English Pronunciation](https://jowddin.vercel.app/certificates/coursera-american-english-consonants.jpg) | University of California, Irvine, on Coursera | Jul 2025 |
+| [Fundamentals of English Grammar](https://jowddin.vercel.app/certificates/uniathena-english-grammar.jpg) | UniAthena with Cambridge International Qualifications, UK | Jun 2025 |
+| [ESL003: Upper-Intermediate English as a Second Language](https://jowddin.vercel.app/certificates/saylor-upper-intermediate-english.jpg) | Saylor Academy | Jun 2024 |
+| [English Language Certificate Course (3 months, online)](https://jowddin.vercel.app/certificates/emm-english-course.jpg) | EMM | Jan 2021 |
 
 </details>
 
@@ -115,13 +115,13 @@ I have 26 certificates. Open a group to read the list, or [see the pictures on m
 
 | Certificate | From | Date |
 | --- | --- | --- |
-| Virtual Student Leadership Conference 2026 | GHEA21 and Bard Center for Civic Engagement | Oct 2026 |
-| Certificate of Recognition: Ambassador Award | University of the People | AY2024-T1 |
-| Emotional Intelligence in Teamwork: Strengthening Workplace Relationships | University of the People | Jul 2026 |
-| Financial Literacy for Students: Budgeting, Saving, and Investing with Data | University of the People | Sep 2026 |
-| The Psychology of Teamwork: Understanding Group Dynamics for Success | University of the People | May 2026 |
-| Financial Literacy, Budgeting, and Investing Using Quantitative Skills | University of the People | Apr 2026 |
-| Basics in Human Resource Management | UniAthena with Cambridge International Qualifications, UK | Jun 2025 |
+| [Virtual Student Leadership Conference 2026](https://jowddin.vercel.app/certificates/ghea21-student-leadership-2026.jpg) | GHEA21 and Bard Center for Civic Engagement | Oct 2026 |
+| [Certificate of Recognition: Ambassador Award](https://jowddin.vercel.app/certificates/uopeople-ambassador-award.jpg) | University of the People | AY2024-T1 |
+| [Emotional Intelligence in Teamwork: Strengthening Workplace Relationships](https://jowddin.vercel.app/certificates/uopeople-emotional-intelligence.jpg) | University of the People | Jul 2026 |
+| [Financial Literacy for Students: Budgeting, Saving, and Investing with Data](https://jowddin.vercel.app/certificates/uopeople-financial-literacy.jpg) | University of the People | Sep 2026 |
+| [The Psychology of Teamwork: Understanding Group Dynamics for Success](https://jowddin.vercel.app/certificates/uopeople-psychology-of-teamwork.jpg) | University of the People | May 2026 |
+| [Financial Literacy, Budgeting, and Investing Using Quantitative Skills](https://jowddin.vercel.app/certificates/uopeople-budgeting-quantitative-skills.jpg) | University of the People | Apr 2026 |
+| [Basics in Human Resource Management](https://jowddin.vercel.app/certificates/uniathena-human-resource-management.jpg) | UniAthena with Cambridge International Qualifications, UK | Jun 2025 |
 
 </details>
 
